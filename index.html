@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ColorMate — Tonos del mismo color</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+   
+    </div>
+
+    <div class="controls">
+      <label class="field">
+        <span>Elegir clr</span>
+        <input id="colorPicker" type="color" value="#2D6CDF" />
+      </label>
+
+      <label class="field">
+        <span>Cantidad</span>
+        <input id="count" type="number" min="5" max="12" value="9" />
+      </label>
+
+      <label  class="field">
+        <span>Intensidad</span>
+        <select id="intensity">
+          <option style="background-color: black ;" value="soft">Suave</option>
+          <option style="background-color: black ;" value="normal" selected>Normal</option>
+          <option style="background-color: black ;"  value="vivid">Intenso</option>
+        </select>
+      </label>
+
+      <button id="randomBtn" class="btn">Aleatorio</button>
+    </div>
+  </header>
+
+  <main class="app">
+    <!-- IZQUIERDA -->
+    <aside class="panel">
+      <div class="panelHead">
+        <h2>Colores basicos</h2>
+    
+      </div>
+      <div id="palette" class="grid grid-left"></div>
+    </aside>
+
+    <!-- DERECHA -->
+    <section class="panel">
+      <div class="panelHead">
+        <h2>Tonos del color elegido</h2>
+       
+      </div>
+
+      <div class="rightTop">
+        <div class="selectedBox" id="selectedBox"></div>
+
+        <div class="hint">
+          <p><strong>Tip:</strong> click en un tono para copiar HEX.</p>
+          <p id="wcagInfo" class="muted"></p>
+        </div>
+      </div>
+
+      <div id="recommendations" class="grid grid-right"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
